@@ -1,0 +1,33 @@
+/* Barre du haut : la même sur toutes les pages. */
+.tete,.tete *,.tete *::before,.tete *::after{box-sizing:border-box}
+.tete{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  height:4.5rem;padding:0 clamp(1.25rem,5vw,5rem);background:#140f38;color:#fff;font:400 1.0625rem/1.6 Montserrat,"Montserrat Variable",system-ui,sans-serif}
+.tete a{color:#fff;text-decoration:none}
+.tete :focus-visible{outline:3px solid #f2a900;outline-offset:4px;border-radius:4px}
+.tete .marque{display:flex;align-items:center;gap:.75rem;font-weight:800;font-size:1.15rem;line-height:1.1}
+.tete .marque img{height:2.9rem;width:auto;max-width:none}
+.tete .marque small{display:block;font:400 .56rem/1.5 Michroma,sans-serif;letter-spacing:.04em;white-space:nowrap}
+.tete-actions{display:flex;align-items:center;gap:1.5rem}
+.tete .tel{font-weight:600;white-space:nowrap}
+.tete .bouton{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:0 1.1rem;border-radius:.5rem;background:#f2a900;color:#140f38;font-weight:700;font-size:.95rem;white-space:nowrap;transition:background .3s}
+.tete .bouton:hover{background:#ffc03a}
+.tete .nav{display:flex;gap:1.5rem;margin-inline:auto}
+.tete nav a{font-weight:600;font-size:.95rem;white-space:nowrap}
+.tete .nav a{padding:.4rem 0;border-bottom:2px solid transparent}
+.tete nav a:hover,.tete nav a[aria-current]{color:#ffc03a}
+.tete .nav a[aria-current]{border-color:#f2a900}
+.menu{display:none;position:relative}
+.menu summary{display:grid;place-items:center;width:2.75rem;height:2.75rem;cursor:pointer;list-style:none}
+.menu summary::-webkit-details-marker{display:none}
+.menu span,.menu span::before,.menu span::after{display:block;width:1.5rem;height:2px;background:#fff;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.menu span::before,.menu span::after{content:"";transform:translateY(-.5rem)}
+.menu span::after{transform:translateY(calc(.5rem - 2px))}
+.menu[open] span{background:none}
+.menu[open] span::before{transform:translateY(2px) rotate(45deg)}
+.menu[open] span::after{transform:rotate(-45deg)}
+.menu nav{position:fixed;top:4.5rem;left:0;right:0;max-height:calc(100vh - 4.5rem);overflow-y:auto;padding:.5rem clamp(1.25rem,5vw,5rem) 1.5rem;background:#140f38;box-shadow:0 1.5rem 2rem rgb(13 9 40/.5)}
+.menu nav a{display:block;padding:.95rem 0;border-bottom:1px solid rgb(255 255 255/.14);font-size:1.1rem}
+@media (max-width:1240px){.tete .nav{display:none}.menu{display:block}.tete-actions{gap:.75rem}}
+@media (max-width:860px){.tete .tete-actions>.tel{display:none}}
+@media (max-width:480px){.tete{padding-right:.75rem}.tete .marque{gap:.5rem}.tete .bouton{padding:0 .8rem;font-size:.85rem}.tete-actions{gap:.25rem}}
+@media (prefers-reduced-motion:reduce){.tete *{transition:none!important}}

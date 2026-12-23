@@ -18,32 +18,14 @@ a{color:inherit}
 .passer{position:absolute;left:-999px}
 .passer:focus{left:1rem;top:1rem;z-index:30;background:#fff;color:var(--bleu-fonce);padding:.75rem 1rem}
 
-/* En-tête */
-.tete{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:1rem;
-  height:4.5rem;padding:0 var(--marge);background:var(--nuit);color:#fff}
+/* Marque et boutons (la barre du haut est dans entete.css) */
 .marque{display:flex;align-items:center;gap:.75rem;text-decoration:none;font-weight:800;font-size:1.15rem;line-height:1.1}
 .marque img{height:2.9rem;width:auto}
 .marque small{display:block;font:400 .56rem/1.5 Michroma,sans-serif;letter-spacing:.04em;white-space:nowrap}
-.tete div{display:flex;align-items:center;gap:1.5rem}
 .tel{font-weight:600;text-decoration:none;white-space:nowrap}
 .bouton{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.4rem;border-radius:.5rem;
   background:var(--or);color:var(--nuit);font-weight:700;text-decoration:none;white-space:nowrap;transition:background .3s,box-shadow .5s var(--sortie)}
 .bouton:hover{background:var(--or-vif);box-shadow:0 0 0 .5rem rgb(242 169 0/.22)}
-.tete .bouton{min-height:2.75rem;padding:0 1.1rem;font-size:.95rem}
-.nav{display:flex;gap:1.6rem;margin-inline:auto}
-.nav a,.menu nav a{text-decoration:none;font-weight:600;font-size:.95rem;white-space:nowrap}
-.nav a:hover{color:var(--or-vif)}
-.menu{display:none;position:relative}
-.menu summary{display:grid;place-items:center;width:2.75rem;height:2.75rem;cursor:pointer;list-style:none}
-.menu summary::-webkit-details-marker{display:none}
-.menu span,.menu span::before,.menu span::after{display:block;width:1.5rem;height:2px;background:#fff;transition:transform .35s var(--sortie)}
-.menu span::before,.menu span::after{content:"";transform:translateY(-.5rem)}
-.menu span::after{transform:translateY(calc(.5rem - 2px))}
-.menu[open] span{background:none}
-.menu[open] span::before{transform:translateY(2px) rotate(45deg)}
-.menu[open] span::after{transform:rotate(-45deg)}
-.menu nav{position:fixed;top:4.5rem;left:0;right:0;padding:.5rem var(--marge) 1.5rem;background:var(--nuit);box-shadow:0 1.5rem 2rem rgb(13 9 40/.5)}
-.menu nav a{display:block;padding:.95rem 0;border-bottom:1px solid rgb(255 255 255/.14);font-size:1.1rem}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin-top:1.75rem}
 
 /* La ronde de nuit. Sans animation : chaque photo est suivie de son texte. */
@@ -134,10 +116,7 @@ footer p+p{margin-top:.6rem}
 footer .marque{display:inline-flex;color:#fff;margin-bottom:1.5rem}
 
 .legal{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:1.25rem!important}
-@media (max-width:1180px){.nav{display:none}.menu{display:block}.tete div{gap:.75rem}}
-@media (max-width:480px){.tete{padding-right:.75rem}.tete .marque{gap:.5rem}.tete .bouton{padding:0 .8rem;font-size:.85rem}.tete div{gap:.25rem}}
 @media (max-width:860px){
-  .tete .tel{display:none}
   .preuves .cote,.zones .cote,.detail{grid-template-columns:minmax(0,1fr)}
   .devis ol{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
