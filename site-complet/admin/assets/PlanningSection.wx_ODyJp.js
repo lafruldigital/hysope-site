@@ -25,6 +25,19 @@ import { c as C, i as w, l as T, n as E, r as D, s as O, t as k, u as A } from "
 import { a as j, i as M, n as N, o as P, r as F, t as I } from "./model.BLPL9e90.js";
 import { t as L } from "./export.DOu3_fmE.js";
 import { DayEditor, lineColor, tint, shiftTag, holiday } from "./jour.js";
+// Jours travaillés après la fin de validité de la carte professionnelle : la validation est refusée.
+function joursSansCarte(shifts, valable) {
+  return valable ? [...new Set(shifts.filter((e) => e.day > valable).map((e) => e.day))].sort() : [];
+}
+// Rappel de remise du planning à l'agent, 7 jours avant le début du mois.
+function rappelRemise(annee, mois, statut) {
+  let debut = p(annee, mois, 1),
+    limite = m(debut, -7),
+    auj = c();
+  if (auj <= limite) return { id: `remise`, level: `warning`, text: `À remettre à l'agent au plus tard le ${u(limite)} (7 jours avant le début du mois).` };
+  if (auj < debut || statut === `brouillon`) return { id: `remise`, level: `warning`, text: `Délai de remise dépassé : ce planning devait être remis à l'agent avant le ${u(limite)}.` };
+  return null;
+}
 var R = e(),
   z = n.minDailyRestHours * 60,
   B = n.maxDailyHours * 60,
@@ -320,7 +333,7 @@ function X({ initial: e, agent: i, allLines: a, sites: allSites }) {
       lineLabels: H,
       otherShifts: O,
       cardValidUntil: i.card_valid_until,
-    }),
+    }).concat(rappelRemise(l.year, l.month, l.status) ?? []),
     J = (e) => {
       (f((t) => ({ ...t, shifts: j(e) })), v(!0));
     },
@@ -358,6 +371,11 @@ function X({ initial: e, agent: i, allLines: a, sites: allSites }) {
     D(``);
     let t = l.shifts.find((e) => !g(e.start_time) || !g(e.end_time) || e.start_time === e.end_time);
     if (t) return D(`Créneau incomplet le ${u(t.day)} : vérifiez les heures de début et de fin.`);
+    if (e === `validate` || l.status === `valide`) {
+      let sans = joursSansCarte(l.shifts, i.card_valid_until);
+      if (sans.length)
+        return D(`Validation impossible : la carte professionnelle de ${i.last_name} ${i.first_name} n'est plus valable après le ${u(i.card_valid_until)}, et ${sans.length} jour${sans.length > 1 ? `s sont prévus` : ` est prévu`} ensuite. Mettez à jour la carte sur sa fiche ou retirez ces jours.`);
+    }
     b(!0);
     try {
       let t = e === `validate` || l.status === `valide`,
@@ -532,7 +550,7 @@ function X({ initial: e, agent: i, allLines: a, sites: allSites }) {
           (0, Y.jsxs)(`p`, {
             className: `mt-3 text-xs`,
             children: [
-              `Les alertes n'empêchent ni l'enregistrement, ni la validation`,
+              `Seule une carte professionnelle expirée bloque la validation`,
               ae.length ? ` : vérifiez les points en rouge avant de diffuser le planning` : ``,
               `.`,
             ],
