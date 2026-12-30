@@ -9,9 +9,9 @@
 
 | Partie | Émotion | Ce qui la provoque |
 |---|---|---|
-| Portail, chantier, magasin, chien | Veille, attention | La lampe dans le noir |
+| Portail, chantier, magasin, immeuble | Veille, attention | La lampe dans le noir |
 | L'aube | Soulagement | La lumière revient |
-| Huit métiers | Clarté | Une liste à ouvrir, sans cartes |
+| Six métiers | Clarté | Une liste à ouvrir, sans cartes |
 | Ce que vous pouvez vérifier | Confiance | Autorisation, carte professionnelle, dirigeant |
 | Trois départements | Proximité | La carte des secteurs |
 | Parlez-nous de votre site | Élan | Quatre étapes et le téléphone |
@@ -20,6 +20,9 @@
 
 - Aucun mot anglais dans les photos, aucun uniforme évoquant la police, la gendarmerie ou la douane.
 - Aucun client cité sans accord écrit.
+- Numéro d'autorisation et mention de l'article L. 612-14 sur chaque page, document et email.
+- Prestations masquées : protection rapprochée (ne se cumule pas avec la surveillance) et conducteur de chien (pas d'agent cynophile pour l'instant).
+- Ne pas écrire « hôtesse d'accueil », « palpation », « sélection » ni « intervention » dans les prestations.
 - Aucun chiffre, avis ou label non vérifié.
 
 ## À confirmer

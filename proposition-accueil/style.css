@@ -44,7 +44,7 @@ a{color:inherit}
   transform:scale(calc(1.02 + (var(--p) - var(--debut))*.28))}
 .df-actif .poste img{height:100%}
 .df-actif .poste.premier picture{opacity:1}
-.df-actif .chien picture,.df-actif .aube picture{background:var(--nuit)}
+.df-actif .aube picture{background:var(--nuit)}
 .df-actif .noir,.df-actif .halo{display:block;position:absolute;inset:0;pointer-events:none}
 .df-actif .noir{z-index:3;opacity:var(--n,1);
   background:radial-gradient(circle at var(--x,70%) var(--y,40%),transparent 0,rgb(15 11 44/.12) calc(var(--r,30vw)*.5),rgb(13 9 40/.8) calc(var(--r,30vw)*.88),rgb(13 9 40/.95) var(--r,30vw))}
@@ -53,7 +53,6 @@ a{color:inherit}
 .df-actif .df-voile{z-index:5;opacity:var(--v,1);background:radial-gradient(95% 90% at 0% 100%,rgb(13 9 40/.88),rgb(13 9 40/.55) 45%,transparent 72%)}
 .df-actif .df-texte{z-index:6;max-width:min(56rem,100%);padding:0 var(--marge) clamp(2.5rem,9vh,6rem)}
 @media (min-width:701px){
-  .df-actif .chien img{width:62%;margin-left:auto;-webkit-mask:linear-gradient(90deg,transparent,#000 22%);mask:linear-gradient(90deg,transparent,#000 22%)}
   .df-actif .aube .df-texte{left:auto;right:0;bottom:auto;top:16%;width:min(56vw,46rem)}
 }
 @media (max-width:700px){

@@ -12,16 +12,15 @@
     if (!ronde.classList.contains('df-actif')) return;
     const p = parseFloat(ronde.style.getPropertyValue('--p')) || 0;
     const l = innerWidth, h = innerHeight, etroit = l <= 700;
-    const face = etroit ? 0 : borne((p - .58) / .05) * borne((AUBE - p) / .03); // le chien : on éclaire tout le visage
     // Trajet de la ronde : un va-et-vient lent, plutôt à droite sur grand écran
-    const rx = etroit ? l * (.5 + .22 * Math.sin(p * 22)) : l * (.66 + .15 * Math.sin(p * 22)) * (1 - face) + l * .72 * face;
+    const rx = etroit ? l * (.5 + .22 * Math.sin(p * 22)) : l * (.66 + .15 * Math.sin(p * 22));
     const ry = h * ((etroit ? .3 : .42) + .07 * Math.cos(p * 16));
     main += (tient - main) * .1;
     const bx = rx + (cx - rx) * main, by = ry + (cy - ry) * main;
     x = x === null ? bx : x + (bx - x) * .16;
     y = y === null ? by : y + (by - y) * .16;
     const jour = borne((p - AUBE) / .1);
-    const rayon = (etroit ? l * .62 : Math.min(l * .3, h * .56)) * (1 + face * .3) * (1 + jour * 4);
+    const rayon = (etroit ? l * .62 : Math.min(l * .3, h * .56)) * (1 + jour * 4);
     const s = ronde.style;
     s.setProperty('--x', x.toFixed(1) + 'px');
     s.setProperty('--y', y.toFixed(1) + 'px');
