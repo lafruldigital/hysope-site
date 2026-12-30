@@ -30,4 +30,5 @@
 @media (max-width:1240px){.tete .nav{display:none}.menu{display:block}.tete-actions{gap:.75rem}}
 @media (max-width:860px){.tete .tete-actions>.tel{display:none}}
 @media (max-width:480px){.tete{padding-right:.75rem}.tete .marque{gap:.5rem}.tete .bouton{padding:0 .8rem;font-size:.85rem}.tete-actions{gap:.25rem}}
+@media (max-width:379px){.tete-actions>.bouton{display:none!important}} /* « Devis » reste dans la barre du bas */
 @media (prefers-reduced-motion:reduce){.tete *{transition:none!important}}

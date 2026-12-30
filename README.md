@@ -22,4 +22,4 @@ Puis ouvrir http://localhost:4500.
 
 1. Reprendre les sections de `proposition-accueil/index.html` dans la page d'accueil.
 2. Les liens du menu, du devis et des pages légales visent déjà les adresses du site (`/services/`, `/devis/`…). Ils ne répondent pas quand on ouvre ce dossier seul.
-3. Retirer la balise `noindex`.
+3. Garder les balises de partage et les données d'entreprise de l'en-tête.
