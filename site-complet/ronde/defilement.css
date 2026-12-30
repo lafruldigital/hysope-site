@@ -1,0 +1,19 @@
+/* Scènes pilotées au défilement. Sans script ou avec « réduire les animations »,
+   la scène reste une image suivie de ses textes : tout est lisible. */
+.df{position:relative}
+.df-scene{position:relative;overflow:hidden}
+.df-fond{display:block;width:100%;height:auto}
+.df video{display:none}
+.df-texte{position:relative;z-index:3;padding:1.5rem clamp(1.25rem,5vw,5rem)}
+
+.df-actif{height:calc(var(--df-ecrans,4)*100vh);height:calc(var(--df-ecrans,4)*100svh)}
+.df-actif .df-scene{position:sticky;top:0;height:100vh;height:100svh}
+.df-actif .df-fond,.df-actif video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.df-actif video{display:block;opacity:0}
+.df-actif video.df-pret{opacity:1}
+.df-actif .df-texte{position:absolute;left:0;bottom:0;max-width:min(38rem,100%);padding-block:clamp(2rem,8vh,6rem);will-change:transform,opacity}
+/* Voile : seulement dans le coin du texte, pour garder l'image vive */
+.df-voile{display:none}
+.df-actif .df-voile{display:block;position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:radial-gradient(120% 90% at 0% 100%,rgb(0 0 0/.72),rgb(0 0 0/.35) 38%,transparent 66%)}
+.df-calque{will-change:transform}

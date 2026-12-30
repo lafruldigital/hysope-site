@@ -5,14 +5,17 @@ Site d'Hysope Sécurité Privée (Aube, Marne, Seine-et-Marne).
 | Dossier | Contenu |
 |---|---|
 | `proposition-accueil/` | Nouvelle page d'accueil proposée, « La ronde de nuit ». HTML, CSS et JavaScript, sans bibliothèque. |
+| `site-complet/` | Le site validé dans l'aperçu : toutes les pages et l'espace admin de démonstration (données fictives). |
+| `signature-email/` | Signature email avec le numéro d'autorisation et la mention obligatoire. |
 | `BRIEF.md` | Direction artistique, faits vérifiés et points à confirmer. |
 
-Le code source du site actuel (Astro, espace admin compris) n'est pas encore dans ce dépôt.
+`site-complet/` est la version construite, pas le code source. Les formulaires n'y envoient rien (`apercu.js`) et l'admin n'est relié à aucune base.
+Le code source (Astro, Supabase) n'est pas encore dans ce dépôt.
 
-## Voir la proposition
+## Voir le site
 
 ```bash
-cd proposition-accueil
+cd site-complet
 python3 -m http.server 4500
 ```
 

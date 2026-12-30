@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signature email Hysope</title>
+<meta name="claude:search" content="Signature email d'Hysope Sécurité Privée avec le numéro d'autorisation CNAPS et la mention légale obligatoire, à copier dans Gmail, avec les étapes d'installation.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#231f20;font:17px/1.55 Montserrat,system-ui,sans-serif}
+header{background:#140f38;color:#fff;padding:3rem max(1.25rem,calc(50vw - 23rem)) 6rem}h1{margin:0;font-size:clamp(1.9rem,5vw,2.6rem);line-height:1.1}header p{margin:.8rem 0 0;max-width:40ch}
+main{padding:0 max(1.25rem,calc(50vw - 23rem)) 4rem}.carte{margin-top:-3.5rem;background:#fff;border:1px solid #d9dae9;border-radius:12px;padding:1.75rem;box-shadow:0 18px 40px -24px rgb(20 15 56/.6)}
+button{margin-top:1.25rem;min-height:48px;padding:0 1.4rem;border:0;border-radius:8px;background:#f2a900;color:#140f38;font:700 1rem Montserrat,system-ui,sans-serif;cursor:pointer}button:focus-visible{outline:3px solid #2e3092;outline-offset:3px}
+#etat{margin-left:1rem;font-weight:600;color:#1b7a43}h2{margin:2.5rem 0 .5rem;font-size:1.35rem;color:#1c1649}li{padding:.25rem 0}
+</style></head><body>
+<header><h1>Signature email Hysope</h1><p>Avec le numéro d’autorisation et la mention obligatoire, à mettre sous tous les emails de l’entreprise.</p></header>
+<main><div class="carte"><div id="sig"><div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#231f20"><b style="font-size:16px;color:#2e3092">Horace Zohoungbogbo</b><br>Gérant, <b>Hysope Sécurité Privée</b><br>07 66 55 66 26 | hysopesecuriteprivee@gmail.com<br>16 rue Jean-Baptiste de Lesseps, 10510 Maizières-la-Grande-Paroisse<br><span style="font-size:11px;color:#4b4a63">HYSOPE SECURITE PRIVEE, 928 848 829 R.C.S. Troyes<br>Autorisation d’exercer : AUT-010-2123-06-25-20240938844<br>L’autorisation d’exercice ne confère aucune prérogative de puissance publique à l’entreprise ou aux personnes qui en bénéficient.</span></div></div>
+<button id="copier" type="button">Copier la signature</button><span id="etat" role="status"></span></div>
+<h2>L’installer dans Gmail (sur ordinateur)</h2>
+<ol><li>Ouvrez Gmail avec le compte hysopesecuriteprivee@gmail.com.</li><li>Cliquez sur la roue dentée, puis « Voir tous les paramètres ».</li><li>Dans l’onglet « Général », descendez jusqu’à « Signature » et cliquez sur « Créer ».</li><li>Collez la signature, puis choisissez-la « pour les nouveaux messages » <b>et</b> « pour les réponses et transferts ».</li><li>Cliquez sur « Enregistrer les modifications » en bas de la page.</li></ol>
+<h2>Sur le téléphone</h2><p>L’application Gmail a sa propre signature, sans mise en forme : Paramètres, puis le compte, puis « Signature mobile ». Collez-y le même texte.</p></main>
+<script>{const b=document.getElementById('copier'),e=document.getElementById('etat');b.addEventListener('click',()=>{const s=getSelection(),r=document.createRange();r.selectNodeContents(document.getElementById('sig'));s.removeAllRanges();s.addRange(r);let ok=false;try{ok=document.execCommand('copy')}catch{}if(ok)s.removeAllRanges();e.textContent=ok?'Signature copiée':'Texte sélectionné : copiez-le avec Ctrl+C ou Cmd+C'})}</script>
+</body></html>
