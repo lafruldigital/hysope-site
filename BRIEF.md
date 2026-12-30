@@ -27,7 +27,6 @@
 
 ## À confirmer
 
-- « Plus de 25 ans d'expérience » : retiré ici tant que l'origine du chiffre n'est pas confirmée (société en activité depuis juin 2024).
 - Auteurs et licences des cinq photos.
 - Relecture des textes réglementaires par le CNAPS ou un juriste.
 - Remplacement des photos par de vraies photos de l'équipe.
